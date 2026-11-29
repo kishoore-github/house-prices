@@ -13,3 +13,9 @@ Download `train.csv` and `data_description.txt` from the Kaggle competition page
 
 ## Run
 `uv sync` then `uv run python src/house_prices_eda/__init__.py`
+
+| Model | MAE | RMSE | R² |
+| Baseline (median) | $54,472 | $72,423 | ~0 |
+| Linear regression (36 numeric features) | $20,526 | $27,466 | 0.851 |
+
+only numeric columns are used, fill values are computed on all rows, and Ridge, categorical encoding, and cross-validation are planned.
